@@ -32,8 +32,14 @@ The following results are the average of 10 runs reported in my master's thesis.
 
 ## Code
 
-The original research notebook is being reviewed and prepared for sharing.
-The code and its execution requirements will be documented before publication.
+The research notebook used in this study is available in this repository:
+
+- `domestic_violence_audio_classification.ipynb`
+
+The notebook contains the implementation of CNN, CNN-SVM,
+and CNN-XGBoost models.
+
+The dataset is not included in this repository.
 
 ## Limitations
 
